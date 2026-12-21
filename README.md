@@ -1,50 +1,51 @@
 ## Hi, I'm Pablo 👋
 
-Sales leader with 6+ years running teams and operations, turned AI systems builder.
-Founder of Apohara. By day market intelligence and government sales; by night open-source
-infrastructure for multi-agent systems: security, context and evidence with repro scripts and public demos.
+By day senior sales executive; by night open-source infrastructure for multi-agent systems: security, context and evidence, with repro scripts and public demos.
 
-I program by directing fleets of coding agents; design, invariants and ship decisions are mine.
+Seven years in sales taught me that the expensive failures are the quiet ones: the deal that looked closed, the report nobody checked. Coding agents fail the same way, so that is what I build for. Gates that stop an agent before it does damage, and evidence you can verify after it is done. Mostly in Rust.
 
-### 🏁 Featured: Winning first place for "Best use of Kiro" at the Web Data UNLOCKED Hackathon & Winning the Hackathon ForoBiotech “One Health” Montevideo, Uruguay — 2026
+Montevideo, Uruguay. If you work on agent safety, evaluation or developer tooling, I'd like to hear what you're building.
 
-### 🎮 Game preservation & systems
+### Selected work
 
-- [**AnyPS5**](https://github.com/boykopovar/AnyPS5): active contributor. Converting PS5 executables to run natively on Linux and Windows ([my fork](https://github.com/SuarezPM/AnyPS5))
-- [**Leonida**](https://github.com/ItsNotRexed/Leonida): active contributor. Native PC recompilation of the Xbox version of GTA 6 ([my fork](https://github.com/SuarezPM/Leonida))
+Hackathon builds, archived and kept as-is. Each README states its own limits.
 
-### 🛠️ Also
+| Project | What it does |
+|---|---|
+| [agentguard](https://github.com/SuarezPM/apohara-agentguard) | Offline gate between a coding agent and your machine: seccomp, Landlock, MCP proxy. Zero false positives across 73 tests; on a synthetic corpus it still misses 94.8% of paraphrased attacks, and the README says so. |
+| [kitty-code](https://github.com/SuarezPM/kitty-code) | How far does a 9B code model get on an 8 GB RTX 2060 Super when the harness does the heavy lifting? Guarded tool loop, hash-checked edits, honest benchmarks. |
+| [codesearch](https://github.com/SuarezPM/apohara-codesearch) | Hybrid code search for agents over MCP. One Rust binary, no embedding model, no database. |
+| [sealchain](https://github.com/SuarezPM/apohara-sealchain) | Signed receipts for AI-generated artifacts that anyone can verify independently. |
 
-- 🤖 Big fan of working with AI: agents, automation and tooling that make day-to-day ops faster and less error-prone
-- 🦀 [**apohara-agentguard**](https://github.com/SuarezPM/apohara-agentguard): deterministic offline Rust gate for coding agents (seccomp, Landlock, MCP proxy, CI, SLSA L3) — my most-starred repo. Limit: paraphrase attacks 94.8% FN, synthetic corpus
-- 🐱 [**kitty-code**](https://github.com/SuarezPM/kitty-code): local-first Rust harness for small code models (ornith:9b Q4_K_M via Ollama) on consumer GPUs, tested on RTX 2060 Super 8GB. Guard-gated tool loop, hashline BLAKE3 edits, quality monitor, episodic memory. Honest benches, research harness not prod
+### Wins
 
-### Tech
+- 1st place, Best use of Kiro · Web Data UNLOCKED hackathon (lablab.ai), 2026, with [Synthex](https://github.com/SuarezPM/apohara-synthex)
+- 1st place · ForoBiotech "One Health" hackathon, Montevideo, 2026
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat&logo=astro&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![MCP](https://img.shields.io/badge/Model_Context_Protocol-5A4FCF?style=flat)
-![Claude](https://img.shields.io/badge/Claude-D97706?style=flat&logo=anthropic&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black) ![CachyOS](https://img.shields.io/badge/CachyOS-00AA88?style=flat&logo=cachyos&logoColor=white) ![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=flat&logo=archlinux&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black) ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+### Research
+
+[INV-15: A Formal Safety Invariant for KV-Cache Reuse in Multi-Agent Judge Pipelines](https://zenodo.org/records/20412807) (preprint, Zenodo, 2026). Sharing a KV cache across agents saves memory but quietly breaks the agents that judge other agents' output; the paper defines when a judge must skip the shared cache, and checks that rule across the gate's full input space.
+
+### How I work
+
+Big fan of working with AI: agents, automation and tooling that make day-to-day ops faster and less error-prone.
+
+I write the spec and the invariants. Coding agents write most of the first draft. Nothing ships until I have read it and a test shows it holds.
+
+### Game preservation
+
+5 merged PRs in [AnyPS5](https://github.com/boykopovar/AnyPS5) (~64k ★), which ports PS5 executables to run natively on Linux and Windows ([my fork](https://github.com/SuarezPM/AnyPS5)).
 
 ### Stats
 
 ![stats](https://github-readme-stats-three-coral-78.vercel.app/api?username=SuarezPM&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8ADC16&icon_color=8ADC16)
 ![top langs](https://github-readme-stats-three-coral-78.vercel.app/api/top-langs/?username=SuarezPM&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8ADC16)
 
-### 📫 Connect
+---
 
-<div align="center">
+Rust · Python · TypeScript · Linux · MCP
 
-[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SuarezPM)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/suarezpm/)
-[![Email](https://img.shields.io/badge/Email-8ADC16?style=for-the-badge&logo=gmail&logoColor=0D1117)](mailto:suarezpm@csnat.unt.edu.ar)
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/suarezpm/) · [Email](mailto:p.ms.08@hotmail.com)
 
 ## 🐍 Contribution Snake
 
