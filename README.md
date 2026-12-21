@@ -26,7 +26,7 @@ Hackathon builds, archived and kept as-is. Each README states its own limits.
 
 Big fan of working with AI: agents, automation and tooling that make day-to-day ops faster and less error-prone.
 
-I write the spec and the invariants. Coding agents write most of the first draft. Nothing ships until I have test it.
+I write the spec and the invariants. Coding agents write most of the first draft. Nothing ships until I have tested it.
 
 ### Game preservation
 
