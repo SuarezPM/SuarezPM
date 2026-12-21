@@ -2,10 +2,6 @@
 
 By day senior sales executive; by night open-source infrastructure for multi-agent systems: security, context and evidence, with repro scripts and public demos.
 
-Seven years in sales taught me that the expensive failures are the quiet ones: the deal that looked closed, the report nobody checked. Coding agents fail the same way, so that is what I build for. Gates that stop an agent before it does damage, and evidence you can verify after it is done. Mostly in Rust.
-
-Montevideo, Uruguay. If you work on agent safety, evaluation or developer tooling, I'd like to hear what you're building.
-
 ### Selected work
 
 Hackathon builds, archived and kept as-is. Each README states its own limits.
@@ -19,8 +15,8 @@ Hackathon builds, archived and kept as-is. Each README states its own limits.
 
 ### Wins
 
-- 1st place, Best use of Kiro · Web Data UNLOCKED hackathon (lablab.ai), 2026, with [Synthex](https://github.com/SuarezPM/apohara-synthex)
-- 1st place · ForoBiotech "One Health" hackathon, Montevideo, 2026
+- 1st place, Best use of Kiro · Web Data UNLOCKED hackathon (lablab.ai), 2026, with [Synthex](https://github.com/SuarezPM/apohara-synthex) 🏆
+- 1st place · ForoBiotech "One Health" hackathon, Montevideo, 2026 🏆
 
 ### Research
 
@@ -30,7 +26,7 @@ Hackathon builds, archived and kept as-is. Each README states its own limits.
 
 Big fan of working with AI: agents, automation and tooling that make day-to-day ops faster and less error-prone.
 
-I write the spec and the invariants. Coding agents write most of the first draft. Nothing ships until I have read it and a test shows it holds.
+I write the spec and the invariants. Coding agents write most of the first draft. Nothing ships until I have test it.
 
 ### Game preservation
 
