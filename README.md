@@ -39,7 +39,15 @@ I write the spec and the invariants. Coding agents write most of the first draft
 
 ---
 
-Rust · Python · TypeScript · Linux · MCP
+<div align="center">
+
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![MCP](https://img.shields.io/badge/MCP-5A4FCF?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
+
+</div>
 
 [LinkedIn](https://www.linkedin.com/in/suarezpm/) · [Email](mailto:p.ms.08@hotmail.com)
 
