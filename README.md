@@ -2,7 +2,7 @@
 <a href="https://github.com/SuarezPM?tab=repositories">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/room-night.webp">
-  <img src="assets/room-day.webp" width="100%" alt="Pixel art of a room. Someone with headphones works at two screens, one with Doom and one with code. Around the desk: a shelf full of books with a knight's helmet, a window over the sea, a pirate flag, a record player and a sleeping cat">
+  <img src="assets/room-day.webp" width="100%" alt="Pixel art of a room. Someone with headphones works at two screens, one with Doom and one with code. Around the desk: a shelf of books with a knight's helmet, a cat asleep at a window over the sea, a pirate flag and a record player">
 </picture>
 </a>
 </p>
@@ -15,6 +15,8 @@ Funny, stubborn, curious and sharp. Fond of literature, computers and good music
 
 ## <img src="assets/icon-now.png" width="30" align="top" alt=""> What I'm working on
 
+### Rattle
+
 [Rattle](https://github.com/anthropics/rattle) is a new language in which a program brings its mathematical proof or it doesn't build. AI agents ported Doom to it for me. Then we broke it, to see what the proofs were worth.
 
 <table>
@@ -24,12 +26,31 @@ Funny, stubborn, curious and sharp. Fond of literature, computers and good music
 </tr>
 </table>
 
+What we found also went back to the projects that build on Rattle:
+
+| Project | What we contributed |
+|---|---|
+| [Rattle Foundation](https://github.com/rattle-foundation/rattle) | 43 small programs, one for each known compiler fault that we could show. Its tests now check their answers ([#585](https://github.com/rattle-foundation/rattle/pull/585), [#590](https://github.com/rattle-foundation/rattle/pull/590), merged). |
+| [Guizo](https://github.com/cfigueiroa/guizo) | Its weekly check of the compiler asks about those faults with our script ([#203](https://github.com/cfigueiroa/guizo/pull/203), merged). |
+| [rjaq](https://github.com/Constantine3/rjaq) | We reported that its contract allowed a September of 31 days. Now every month's length is proved ([#15](https://github.com/Constantine3/rjaq/issues/15), fixed). |
+
+### Blood
+
+[Blood](https://github.com/anomalyco/blood) is a new language built for speed. AI agents rewrote the city simulation of 1989 in it for me, and then we made room for a thousand cities.
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/SuarezPM/bloodopolis"><img src="assets/bloodopolis.webp" width="100%" alt="BLOODOPOLIS, written in 110 cities, all of them alive. The picture dives into one whose streets draw a heart"></a></td>
+<td width="50%" valign="top"><b><a href="https://github.com/SuarezPM/bloodopolis">Bloodopolis</a></b><br>A thousand cities, alive at once, in one browser tab. AIs wrote their 25 mayors, and yours can be the next.<br><br>Its engine was compared with the original, step by step.<br><br><b><a href="https://bloodopolis.vercel.app">Play it</a></b>, on a computer or a phone.</td>
+</tr>
+</table>
+
 ## <img src="assets/icon-papers.png" width="30" align="top" alt=""> Papers
 
 | Paper | What we found |
 |---|---|
 | [What Should We Ask?](https://doi.org/10.5281/zenodo.25584292) | Twelve proved rules of Doom still let 169 of 176 wrong games through. |
-| [What Did You Prove?](https://doi.org/10.5281/zenodo.25584308) | Of 37 public programs, 35 promise nothing about what they do as a whole. |
+| [What Did You Prove?](https://doi.org/10.5281/zenodo.25584307) | Of 37 public programs, 35 promise nothing about what they do as a whole. |
 | [TwinRattle](https://doi.org/10.5281/zenodo.25584310) | 57,120 programs, and no compiler fault that its documents don't list. |
 | [Proved, and Wrong](https://doi.org/10.5281/zenodo.25584312) | Agents can write a language they have never seen. That wasn't the hard part. |
 | [INV-15](https://doi.org/10.5281/zenodo.20412807) | When an agent that judges others must not share their memory. |
