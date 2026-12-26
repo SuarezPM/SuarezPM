@@ -30,9 +30,9 @@ What we found also went back to the projects that build on Rattle:
 
 | Project | What we contributed |
 |---|---|
-| [Rattle Foundation](https://github.com/rattle-foundation/rattle) | 43 small programs, one for each known compiler fault that we could show. Its tests now check their answers ([#585](https://github.com/rattle-foundation/rattle/pull/585), [#590](https://github.com/rattle-foundation/rattle/pull/590), merged). |
+| [Rattle Foundation](https://github.com/rattle-foundation/rattle) | 43 small programs, one for each documented compiler fault that shows in the first release, and the check that runs them ([#585](https://github.com/rattle-foundation/rattle/pull/585), [#590](https://github.com/rattle-foundation/rattle/pull/590), merged). |
 | [Guizo](https://github.com/cfigueiroa/guizo) | Its weekly check of the compiler asks about those faults with our script ([#203](https://github.com/cfigueiroa/guizo/pull/203), merged). |
-| [rjaq](https://github.com/Constantine3/rjaq) | We reported that its contract allowed a September of 31 days. Now every month's length is proved ([#15](https://github.com/Constantine3/rjaq/issues/15), fixed). |
+| [rjaq](https://github.com/Constantine3/rjaq) | Its contract allowed a September of 31 days, though its code was right. We reported it, and its author now proves the length of every month ([#15](https://github.com/Constantine3/rjaq/issues/15), closed as completed). |
 
 ### Blood
 
