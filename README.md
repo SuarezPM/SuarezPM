@@ -9,7 +9,7 @@
 
 ## Hi, I'm Pablo 👋
 
-By day senior sales executive; by night open-source infrastructure for multi-agent systems: security, context and evidence, with repro scripts and public demos.
+I build software with AI agents and check that it does what it says. I also have more than seven years in sales and operations, so I start with what the client needs. It's all at pablomsuarez.dev, where you can check most of what I claim.
 
 Funny, stubborn, curious and sharp. Fond of literature, computers and good music. Occasional writer, knight of free software, and pirate of anything that lets itself be pirated. In love with science and critical thinking.
 
