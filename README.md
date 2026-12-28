@@ -11,7 +11,7 @@
 
 I build software with AI agents and check that it does what it says. I also have more than seven years in sales and operations, so I start with what the client needs. It's all at [pablomsuarez.dev](https://pablomsuarez.dev/), where you can check most of what I claim.
 
-**[▶ Play Doom, ported to a language with proofs](https://rattldoom.vercel.app/)** · **[▶ Play a thousand cities](https://bloodopolis.vercel.app)** · **[Read the papers](#papers)**
+**[▶ Play Doom, ported to a language with proofs](https://rattldoom.vercel.app/)** · **[▶ Play a thousand cities](https://bloodopolis.vercel.app)** · **[Read the papers](https://pablomsuarez.dev/#papers)**
 
 Funny, stubborn, curious and sharp. Fond of literature, computers and good music. Occasional writer, knight of free software, and pirate of anything that lets itself be pirated. In love with science and critical thinking.
 
@@ -46,8 +46,6 @@ What we found also went back to the projects that build on Rattle:
 <td width="50%" valign="top"><b><a href="https://github.com/SuarezPM/bloodopolis">Bloodopolis</a></b><br>A thousand cities, alive at once, in one browser tab. AIs wrote their 25 mayors, and yours can be the next.<br><br>Its engine was compared with the original, step by step.<br><br><b><a href="https://bloodopolis.vercel.app">Play it</a></b>, on a computer or a phone.</td>
 </tr>
 </table>
-
-<a name="papers"></a>
 
 ## <img src="assets/icon-papers.png" width="30" align="top" alt=""> Papers
 
