@@ -23,7 +23,7 @@ Funny, stubborn, curious and sharp. Fond of literature, computers and good music
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/SuarezPM/RattlDOOM"><img src="assets/rattldoom.webp" width="100%" alt="RattlDOOM, written in 231 games of Doom, all of them running"></a><br><b><a href="https://github.com/SuarezPM/RattlDOOM">RattlDOOM</a></b><br>Doom, proved never to panic, whatever the level. Change one operator and a locked door opens, and the proof still passes.<br><br><b><a href="https://rattldoom.vercel.app/">Play it in the browser</a></b>. That version is a tested translation; the proof is of the Linux program.</td>
+<td width="50%" valign="top"><a href="https://github.com/SuarezPM/RattlDOOM"><img src="assets/rattldoom.webp" width="100%" alt="RattlDOOM, written in 231 games of Doom, all of them running"></a><br><b><a href="https://github.com/SuarezPM/RattlDOOM">RattlDOOM</a></b><br>Doom, proved never to panic, whatever the level. Change one operator and a locked door opens, and the safety proof still passes.<br><br><b><a href="https://rattldoom.vercel.app/">Play it in the browser</a></b>. That version is a tested translation; the proof is of the Linux program.</td>
 <td width="50%" valign="top"><a href="https://github.com/SuarezPM/RATTLEd"><img src="assets/rattled.svg" width="100%" alt="RATTLEd, written in 176 blocks. Something shakes the word and 169 of them fall"></a><br><b><a href="https://github.com/SuarezPM/RATTLEd">RATTLEd</a></b><br>What fell out when we shook the proofs, ours and other people's. With twelve rules of Doom proved, 169 of 176 wrong games still passed.<br><br><b><a href="https://doi.org/10.5281/zenodo.25584292">Read why</a></b></td>
 </tr>
 </table>
@@ -51,7 +51,7 @@ What we found also went back to the projects that build on Rattle:
 
 ## <img src="assets/icon-papers.png" width="30" align="top" alt=""> Papers
 
-Independent preprints, not peer reviewed. The data is in each repository.
+Independent preprints, not peer reviewed.
 
 | Paper | What we found |
 |---|---|
@@ -93,4 +93,4 @@ All but AnyPS5 are hackathon builds, archived and kept as-is. Each README states
 </a>
 </p>
 
-<p align="center">Open to full-time work, in Montevideo or remote. <a href="https://pablomsuarez.dev/cv.html">CV</a>, <a href="https://www.linkedin.com/in/suarezpm/">LinkedIn</a> or <a href="mailto:p.ms.08@hotmail.com">email</a>.</p>
+<p align="center"><a href="https://pablomsuarez.dev/cv.html">CV</a>, <a href="https://www.linkedin.com/in/suarezpm/">LinkedIn</a> or <a href="mailto:p.ms.08@hotmail.com">email</a>, from Montevideo</p>
